@@ -68,6 +68,12 @@ export function DatenschutzView({ lang }: { lang: Lang }) {
           : "All fonts are loaded from garum.guide itself. There is no connection to Google or any other font provider."}</p>
       </section>
       <section>
+        <h2>Newsletter</h2>
+        <p>{de ? "Wenn du dich für den Newsletter anmeldest, schicken wir dir zuerst eine Mail mit einem Bestätigungslink. Erst nach deinem Klick wird deine E-Mail-Adresse gespeichert, und zwar beim Versanddienst Resend (Resend, Inc., USA), der auch die Newsletter verschickt. Gespeichert werden nur die Adresse und der Anmeldestatus. Öffnungen und Klicks werden nicht ausgewertet. Jeder Newsletter enthält einen Link zum Abmelden; danach erhältst du keine Mails mehr, und auf Wunsch löschen wir deine Adresse ganz. Einzelheiten: "
+          : "If you sign up for the newsletter, we first send you an email with a confirmation link. Only after you click it is your email address stored, with the sending service Resend (Resend, Inc., USA), which also sends the newsletters. Only the address and your subscription status are stored. Opens and clicks are not tracked. Every newsletter contains an unsubscribe link; after that you receive no more emails, and on request we delete your address entirely. Details: "}
+          <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">{de ? "Datenschutzerklärung von Resend" : "Resend privacy policy"}</a>.</p>
+      </section>
+      <section>
         <h2>{de ? "Kontakt per E-Mail" : "Contact by email"}</h2>
         <p>{de ? "Wenn du eine E-Mail schreibst, werden deine Angaben nur verwendet, um deine Nachricht zu beantworten, und nicht weitergegeben."
           : "If you send an email, your details are used only to answer your message and are not passed on."}</p>

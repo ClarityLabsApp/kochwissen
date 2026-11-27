@@ -10,6 +10,7 @@ import StepFlow from "@/components/visuals/StepFlow";
 import PathNav from "@/components/PathNav";
 import PrintButton from "@/components/PrintButton";
 import MerkButton from "@/components/MerkButton";
+import NewsletterForm from "@/components/NewsletterForm";
 import { ERSATZ } from "@/lib/ersatz";
 import { appearsIn, getEntry, getMasterItem, hasPicture, isTranslated, lernpfade, libraryData, plainText, titleOf, typOf, type Typ } from "@/lib/content";
 import { GROUPS, groupOfType } from "@/lib/nav";
@@ -263,6 +264,7 @@ export default function EntryView({ id, lang }: { id: string; lang: Lang }) {
           return rest.length ? <div className="block"><span className="mono">{L.related}</span><Chips ids={rest} lang={lang} /></div> : null;
         })()}
         {typ !== "welt" && <NextBlock id={id} lang={lang} />}
+        <NewsletterForm lang={lang} compact />
         {(() => {
           // Rückmeldung zum Eintrag: öffnet eine E-Mail mit Titel und Link im Betreff
           const url = `${SITE_URL}${href(lang, `/eintrag/${e.id}`)}`;
